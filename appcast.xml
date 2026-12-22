@@ -3,6 +3,21 @@
     <channel>
         <title>Lykill</title>
         <item>
+            <title>1.2.3</title>
+            <pubDate>Tue, 22 Dec 2026 18:15:21 +0100</pubDate>
+            <sparkle:version>321</sparkle:version>
+            <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/saerdna24/Lykill-releases/releases/download/v1.2.3/Lykill-1.2.3.zip" length="5890263" type="application/octet-stream" sparkle:edSignature="4Okgt82RT3hO4+Vyn9bG5uq2Vx3qzLw631zLFrCiaCSfKfSOP6LzugtuWxxn1WgHFwe1OcqQJdIq609HeX7dAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/saerdna24/Lykill-releases/releases/download/v1.2.3/Lykill321-318.delta" sparkle:deltaFrom="318" length="485178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9EBO3CsJApfRqyaZas/W35KhgCupSPqSC3+5qCPJzCql8xkxbe+gAze8GSsSsCpAKPZ6itTwwgSP86087oLlBA=="/>
+                <enclosure url="https://github.com/saerdna24/Lykill-releases/releases/download/v1.2.3/Lykill321-314.delta" sparkle:deltaFrom="314" length="832250" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TjwuKKVtoyNHkNmH2RYNBZGB13vDLF/Zg1EkDOZyQE+Pg3uhdPN5sb8QBRU3yQKHoUZ9mu3IRW6BMLSjkA+WCQ=="/>
+                <enclosure url="https://github.com/saerdna24/Lykill-releases/releases/download/v1.2.3/Lykill321-312.delta" sparkle:deltaFrom="312" length="830726" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WEIf6PNKyEx8znMA1YdSrTAVL82u2ULyCGP9wOImOL/JSFfiYlyealxmF0371FFVPr4o0gDtHmiK5GdqdxXkAQ=="/>
+                <enclosure url="https://github.com/saerdna24/Lykill-releases/releases/download/v1.2.3/Lykill321-303.delta" sparkle:deltaFrom="303" length="1481694" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5Ata1lRYut34K3LDf+Z/aqnepG962Jt1eQWwiHkOtMIpABQqwJp2x41/h49KKLjTZJ5ufaY+1AniVoAIx05sBA=="/>
+                <enclosure url="https://github.com/saerdna24/Lykill-releases/releases/download/v1.2.3/Lykill321-296.delta" sparkle:deltaFrom="296" length="1548734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FWCRW5vuXX8g30Px4qMKeGVdN3kc9LuAR9pB/N7mpUkxkOnGikYBIENZXk9Jou0pBdc3iu7+tlf9+s07DkYwAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.2</title>
             <pubDate>Fri, 18 Dec 2026 12:57:02 +0100</pubDate>
             <sparkle:version>318</sparkle:version>
@@ -27,18 +42,6 @@
                 <enclosure url="https://github.com/saerdna24/Lykill-releases/releases/download/v1.2.1/Lykill314-312.delta" sparkle:deltaFrom="312" length="257078" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HB7IukytESdGnIWgiUJ/0T2zP2AzO39ThhPXAITgDeSejO03RJaAwKAvYwExwPW5rt8e3Tamb1TOxeB1PRauAw=="/>
                 <enclosure url="https://github.com/saerdna24/Lykill-releases/releases/download/v1.2.1/Lykill314-303.delta" sparkle:deltaFrom="303" length="1275162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tHg1fycb1LBghvjnFA5u2mm6oYoRfqAnPpjCz/AyF70YLqqpy4MxvooVAF7VhiHhIcYCSK48MyFLTi1hHK6UBA=="/>
                 <enclosure url="https://github.com/saerdna24/Lykill-releases/releases/download/v1.2.1/Lykill314-296.delta" sparkle:deltaFrom="296" length="1346246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="g6CEAvTz5NoLzhA6nePbOcXWEq2l6DItyT4u/QbZSdz5EXtaqZOi+WQYZOecYNtXOpo3XacNRQw8AOrYRiZ+Ag=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2.0</title>
-            <pubDate>Tue, 03 Nov 2026 12:28:30 +0100</pubDate>
-            <sparkle:version>312</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/saerdna24/Lykill-releases/releases/download/v1.2.0/Lykill-1.2.0.zip" length="5787339" type="application/octet-stream" sparkle:edSignature="MOnHcpRYT81pfmnpf6hbOd8dfeZ5ED6nHU46ecyQt6gKdWIx01+qN+x+xjORkBkY9G3PR9xx3nXNCdzBy3FpAQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/saerdna24/Lykill-releases/releases/download/v1.2.0/Lykill312-303.delta" sparkle:deltaFrom="303" length="1276490" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6iF5ZOSLo/cM1dGN0RUGcujoXPPxSIAU8eAeHBOzsXO33bco7WejD8u0NIUcnaGVP5uWdhyGLDJuRTs98E4uDw=="/>
-                <enclosure url="https://github.com/saerdna24/Lykill-releases/releases/download/v1.2.0/Lykill312-296.delta" sparkle:deltaFrom="296" length="1344682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DhslvOlf00AKGe88JL7kFpQCf0xMhdNxt4Go/UBvKx/w9PCZgI/y5Bi4O7N4+LjqCi/BeDYZuOhgA7GqPdikDQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
